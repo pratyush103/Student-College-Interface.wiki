@@ -4,12 +4,11 @@
 | MBA.Tech IT                                                           |
 |                                                                       |
 | Contributors:\                                                        |
-| Pratyush Landekar I039\                                               |
-| Nikhil Joshi I030                                                     |
+| Pratyush Landekar \                                               |
+| Nikhil Joshi                                                      |
 +-----------------------------------------------------------------------+
 
-![](vertopal_fd13d3e7cfdb419ab84c0ee3567835b6/media/image2.png){width="1.6229166666666666in"
-height="0.7041666666666667in"}
+
 
 +-----------------------------------------------------------------------+
 | # Introduction                                                        |
