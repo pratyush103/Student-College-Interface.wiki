@@ -5,7 +5,7 @@ image:vertopal_250a448c35154b63be16a0455cc4f908/media/image1.jpeg[image,width=12
 |
 |
 a|
-Python Programming
+=== Python Programming
 
 [.underline]#MBA.Tech IT#
 
