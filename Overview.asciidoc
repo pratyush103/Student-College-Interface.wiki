@@ -1,21 +1,20 @@
-image:vertopal_250a448c35154b63be16a0455cc4f908/media/image1.jpeg[image,width=1296,height=701]
-
 [width="100%",cols="100%",]
 |===
-|
-|
 a|
-=== Python Programming
+== Contributors
 
-[.underline]#MBA.Tech IT#
-
-Contributors: +
 Pratyush Landekar I039 +
 Nikhil Joshi I030
 
+[.underline]#MBA.Tech IT# +
+[.underline]#First Year, Semester II# +
+[.underline]#NMIMS MPSTME, Mumbai#
+
+
+
 |===
 
-image:vertopal_250a448c35154b63be16a0455cc4f908/media/image2.png[image,width=404,height=84]
+
 
 [width="100%",cols="100%",]
 |===
