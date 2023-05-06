@@ -4,8 +4,10 @@
 | MBA.Tech IT                                                           |
 |                                                                       |
 | Contributors:\                                                        |
-| Pratyush Landekar \                                               |
-| Nikhil Joshi                                                      |
+|                                                                       |
+| Pratyush Landekar \                                                   |
+|                                                                       |
+| Nikhil Joshi                                                          |
 +-----------------------------------------------------------------------+
 
 
