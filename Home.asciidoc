@@ -3,8 +3,8 @@
 a|
 == Contributors
 
-Pratyush Landekar I039 +
-Nikhil Joshi I030
+https://github.com/pratyush103[Pratyush Landekar I039] +
+https://github.com/nikhiljoshi1012[Nikhil Joshi I030]
 
 [.underline]#MBA.Tech IT# +
 [.underline]#First Year, Semester II# +
@@ -58,8 +58,8 @@ Our program has the following key features:
 
 === Names of Python Programs part of the project:
 
-* Python Ultimate Student interface.py (Starter Program, login
-interface)
+* https://github.com/pratyush103/Student-College-Interface/wiki/Python-Ultimate-Student-interface.py[Python Ultimate Student interface.py (Starter Program, login interface)]
+
 * Signup_stu.py (student signup window)
 * Signup_tea.py (teacher signup window)
 * App_Stu.py (Student end Application with Marks viewing, Noticeboard,
