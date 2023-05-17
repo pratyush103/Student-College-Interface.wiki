@@ -58,7 +58,7 @@ Our program has the following key features:
 
 === Names of Python Programs part of the project:
 
-* https://github.com/pratyush103/Student-College-Interface/wiki/Python-Ultimate-Student-interface.py[Python Ultimate Student interface.py (Starter Program, login interface)]
+* https://github.com/pratyush103/Student-College-Interface/wiki/Python-Ultimate-Student-interface.py[Python Ultimate Student interface.py]  (Starter Program, login interface)
 
 * Signup_stu.py (student signup window)
 * Signup_tea.py (teacher signup window)
