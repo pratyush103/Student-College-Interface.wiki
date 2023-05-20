@@ -31,11 +31,9 @@ import pandas as pd
 
 # Define file names
 
-password_file = "C:/Users/DELL/Desktop/PPS Code projects/Final
-project/Student interface/passwords.csv"
+password_file = "C:/Users/DELL/Desktop/PPS Code projects/Final project/Student interface/passwords.csv"
 
-name_file = "C:/Users/DELL/Desktop/PPS Code projects/Final
-project/Student interface/names.csv"
+name_file = "C:/Users/DELL/Desktop/PPS Code projects/Final project/Student interface/names.csv"
 
 # Load data from files
 
@@ -45,11 +43,9 @@ names_df = pd.read_csv(name_file, index_col="Roll No.")
 
 # Define file names
 
-password_file = "C:/Users/DELL/Desktop/PPS Code projects/Final
-project/Student interface/passwords -t.csv"
+password_file = "C:/Users/DELL/Desktop/PPS Code projects/Final project/Student interface/passwords -t.csv"
 
-name_file = "C:/Users/DELL/Desktop/PPS Code projects/Final
-project/Student interface/names -t.csv"
+name_file = "C:/Users/DELL/Desktop/PPS Code projects/Final project/Student interface/names -t.csv"
 
 # Load data from files
 
@@ -83,8 +79,7 @@ def teacherlog():
 
     messagebox.showinfo("Success!", "Login successful")
 
-    f=open('C:/Users/DELL/Desktop/PPS Code projects/Final
-project/Temp.txt','w+')
+    f=open('C:/Users/DELL/Desktop/PPS Code projects/Final project/Temp.txt','w+')
 
     f.write(Sapid)
 
@@ -108,8 +103,7 @@ def login():
 
         root.withdraw()
 
-        subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code
-projects/Final project/App/adminconsole.py"])
+        subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code projects/Final project/App/adminconsole.py"])
 
    
 
