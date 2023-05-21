@@ -61,7 +61,7 @@ Our program has the following key features:
 * https://github.com/pratyush103/Student-College-Interface/wiki/Python-Ultimate-Student-interface.py[Python Ultimate Student interface.py]  (Starter Program, login interface)
 
 * https://github.com/pratyush103/Student-College-Interface/wiki/Signup-_stu.py[Signup_stu.py] (student signup window)
-* Signup_tea.py (teacher signup window)
+* https://github.com/pratyush103/Student-College-Interface/wiki/Signup_tea.py[Signup_tea.py] (teacher signup window)
 * App_Stu.py (Student end Application with Marks viewing, Noticeboard,
 Student Handbook, Chatroom, AI Assistant Chatbot)
 * App_Tea.py (Teacher end Application with Marks updating, Noticeboard
