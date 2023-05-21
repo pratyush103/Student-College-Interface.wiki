@@ -1,6 +1,6 @@
 == About
 
-`Python Ultimate Student interface.py` is our *starter program* and *user interface manager*. It acts as a *connecting link* between all of our other major applications like our signup windows `Signup_stu.py` `Signup_tea.py` and applications `App_Stu.py` , `App_Tea.py` and `adminconsole.py`
+`Python Ultimate Student interface.py` is our *starter program* and *user interface manager*. It acts as a *connecting link* between all of our other major applications like our signup windows `https://github.com/pratyush103/Student-College-Interface/wiki/Signup-_stu.py[Signup_stu.py]` `https://github.com/pratyush103/Student-College-Interface/wiki/Signup_tea.py[Signup_tea.py]` and applications `App_Stu.py` , `App_Tea.py` and `adminconsole.py`
 
 image::https://github.com/pratyush103/Student-College-Interface/assets/82302954/8ae2d42b-837b-44dc-a3cf-55902e2ae2ac[Landing Page',width=650]
 
@@ -113,8 +113,7 @@ def login():
 
     # Check if roll no. exists in passwords_df
 
-    elif roll_no not in passwords_df.index and roll_no not in
-passwords_dft.index:
+    elif roll_no not in passwords_df.index and roll_no not inpasswords_dft.index:
 
         print("Invalid Roll No.")
 
@@ -146,8 +145,7 @@ passwords_dft.index:
 
     messagebox.showinfo("Success!", "Login successful")
 
-    f=open('C:/Users/DELL/Desktop/PPS Code projects/Final
-project/Temp.txt','w+')
+    f=open('C:/Users/DELL/Desktop/PPS Code projects/Final project/Temp.txt','w+')
 
     f.write(roll_no)
 
@@ -165,11 +163,9 @@ def run_script():
 
     root.withdraw()
 
-    # Replace "other_script.py" with the filename of the other Python
-script
+    # Replace "other_script.py" with the filename of the other Python script
 
-    subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code
-projects/Final project/Signup window/Signup_stu.py"])
+    subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code projects/Final project/Signup window/Signup_stu.py"])
 ```
 
 This is our login logic where we will retrieve the sapid and the password the user is entering. The entered the sapid is being compared with the student database where it will match the entered sapid with the password and then only proceed. If it does not exist in the student data base but exists in the teachers data base the teacherlog() function which will authenticate the password and sapid in the teacher data base.
@@ -203,8 +199,7 @@ def run_scriptt():
     # Replace "other_script.py" with the filename of the other Python
 script
 
-    subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code
-projects/Final project/Signup window/Signup_tea.py"])
+    subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code projects/Final project/Signup window/Signup_tea.py"])
 
 def login_prompt():
 
@@ -253,8 +248,7 @@ h=Label(login_window,text='Authenticate',fg='#d2232a',bg='white',font=('Bahnschr
 
     # Create the username and password labels and entry fields
 
-    username_entry = Entry(login_window,width=25, fg="black", border=0,
-bg="white", font=('Bahnschrift',10))
+    username_entry = Entry(login_window,width=25, fg="black", border=0, bg="white", font=('Bahnschrift',10))
 
     username_entry.grid(row=1, column=0, padx=10, pady=0)
 
@@ -266,13 +260,11 @@ bg="white", font=('Bahnschrift',10))
 
     username_entry.insert(0,'Username')
 
-    Frame(login_window,width=200,height=2,bg='black').grid(row=2,
-column=0, padx=5, pady=0)
+    Frame(login_window,width=200,height=2,bg='black').grid(row=2, column=0, padx=5, pady=0)
 
     def on_enter(e):
 
-        # Execute function when Return key is pressed in the last Entry
-widget
+        # Execute function when Return key is pressed in the last Entry widget
 
         print("Function executed!")
 
@@ -300,11 +292,9 @@ widget
 
    
 
-    Frame(login_window,width=200,height=2,bg='white').grid(row=3,
-column=0, padx=5, pady=10)
+    Frame(login_window,width=200,height=2,bg='white').grid(row=3, column=0, padx=5, pady=10)
 
-    password_entry = Entry(login_window, width=25, fg="black", border=0,
-bg="white", font=('Bahnschrift',10))
+    password_entry = Entry(login_window, width=25, fg="black", border=0, bg="white", font=('Bahnschrift',10))
 
     password_entry.grid(row=4, column=0, padx=0, pady=0)
 
@@ -316,8 +306,7 @@ bg="white", font=('Bahnschrift',10))
 
     password_entry.bind("<Return>", on_enter)    
 
-    Frame(login_window,width=200,height=2,bg='black').grid(row=5,
-column=0, padx=5, pady=0)
+    Frame(login_window,width=200,height=2,bg='black').grid(row=5, column=0, padx=5, pady=0)
 
    
 
@@ -333,8 +322,7 @@ column=0, padx=5, pady=0)
 
             print("Login successful!")
 
-            messagebox.showinfo("Authorized", "Authentication
-Successful")
+            messagebox.showinfo("Authorized", "Authentication Successful")
 
             login_window.destroy()
 
@@ -342,8 +330,7 @@ Successful")
 
         else:
 
-            messagebox.showerror("Unauthorized", "Authentication
-Failed")
+            messagebox.showerror("Unauthorized", "Authentication Failed")
 
             print("Authentication Failed")
 
@@ -351,9 +338,7 @@ Failed")
 
    
 
-    submit_button =
-Button(login_window,width=29,pady=7,text='Authorize',bg='#d2232a',fg='white',border=0,cursor='hand2',
-command=submit_login)
+    submit_button = Button(login_window,width=29,pady=7,text='Authorize',bg='#d2232a',fg='white',border=0,cursor='hand2', command=submit_login)
 
     submit_button.grid(row=6, column=0, columnspan=2, padx=5, pady=10)
 
@@ -395,7 +380,7 @@ command=submit_login)
 ```
 
 
-These two functions open the signup windows for student and teacher signup on being called. The student signup opens by withdrawing the current window and open a sub process to run `Signup_stu.py` while the other functions conducts admin authentication which require admin username and password and after successful admin authentication runs `Signup_tea.py`
+These two functions open the signup windows for student and teacher signup on being called. The student signup opens by withdrawing the current window and open a sub process to run `https://github.com/pratyush103/Student-College-Interface/wiki/Signup-_stu.py[Signup_stu.py]` while the other functions conducts admin authentication which require admin username and password and after successful admin authentication runs `https://github.com/pratyush103/Student-College-Interface/wiki/Signup_tea.py[Signup_tea.py]`
 
 
 
@@ -421,8 +406,7 @@ def open_window():
 
     # Create label and buttons
 
-    label = Label(frme,text='Are you
-a',fg='#d2232a',bg='white',font=('Bahnschrift',13,'bold'))
+    label = Label(frme,text='Are you a',fg='#d2232a',bg='white',font=('Bahnschrift',13,'bold'))
 
     label.pack(padx=10, pady=5)
 
@@ -524,8 +508,7 @@ This is a subframe that contains the buttons for calling the signup window funct
 
  
 
-```python  
-
+```python
 #-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-App_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
 
 def app():    
@@ -534,11 +517,9 @@ def app():    
 
     root.withdraw()
 
-    # Replace "other_script.py" with the filename of the other Python
-script
+    # Replace "other_script.py" with the filename of the other Python script
 
-    subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code
-projects/Final project/App/App_Stu.py"])
+    subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code projects/Final project/App/App_Stu.py"])
 
 def appt():    
 
@@ -546,14 +527,11 @@ def appt():    
 
     root.withdraw()
 
-    # Replace "other_script.py" with the filename of the other Python
-script
+    # Replace "other_script.py" with the filename of the other Python script
 
-    subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code
-projects/Final project/App/App_Tea.py"])
+    subprocess.Popen(["python", "C:/Users/DELL/Desktop/PPS Code projects/Final project/App/App_Tea.py"])
 
-#_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-Login window
-UI_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+#_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-Login window UI_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
 
 root=Tk()
 
